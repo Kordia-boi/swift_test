@@ -1,0 +1,10 @@
+{
+"name" : "Connor",
+"age" : 20,
+"isStudent": true,
+"fruit": [
+{"apple" : 1},
+{"banana" : 3},
+{"grape" : -2}
+]
+}
